@@ -11,6 +11,23 @@ tags
 ID
 .DS_Store*
 
+# Logs and heavy generated files (anywhere)
+*.log
+**/config.log
+build.log
+package.log
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*.dmg
+*.exe
+*.so
+*.dylib
+*.dll
+.mozbuild/
+obj-*
+
 # Vim swap files.
 .*.sw[a-z]
 

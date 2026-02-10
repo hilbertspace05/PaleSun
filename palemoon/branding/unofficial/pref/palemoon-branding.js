@@ -2,6 +2,11 @@
    License, v. 2.0. If a copy of the MPL was not distributed with this
    file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
+#filter substitution
+#filter emptyLines
+#include ../../shared/pref/preferences.inc
+#include ../../shared/pref/uaoverrides.inc
+
 pref("app.vendorURL", "http://www.palemoon.org/");
 pref("browser.identity.ssl_domain_display", 1);
 pref("browser.newtab.url","about:blank");
